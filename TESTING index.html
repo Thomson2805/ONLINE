@@ -1,0 +1,80 @@
+import Head from 'next/head';
+
+export default function Home() {
+  return (
+    <div className="bg-background text-white">
+      <Head>
+        <title>Online Course Landing Page</title>
+        <meta name="description" content="Join our online courses and enhance your skills!" />
+      </Head>
+
+      {/* Header */}
+      <header className="flex justify-between items-center p-6">
+        <h1 className="text-3xl font-bold">Online Course</h1>
+        <nav>
+          <ul className="flex space-x-4">
+            <li><a href="#courses" className="hover:text-accent">Courses</a></li>
+            <li><a href="#about" className="hover:text-accent">About</a></li>
+            <li><a href="#contact" className="hover:text-accent">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      {/* Hero Section */}
+      <section className="flex flex-col items-center justify-center h-screen text-center">
+        <h2 className="text-5xl font-bold mb-4">Unlock Your Potential</h2>
+        <p className="text-xl mb-6">Join our online courses and take your skills to the next level.</p>
+        <a href="#courses" className="bg-accent text-background py-2 px-4 rounded-lg font-semibold hover:bg-white transition">Get Started</a>
+      </section>
+
+      {/* Courses Section */}
+      <section id="courses" className="py-20">
+        <div className="container mx-auto text-center">
+          <h2 className="text-4xl font-bold mb-8">Our Courses</h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div className="bg-secondary p-6 rounded-lg shadow-lg">
+              <h3 className="text-2xl font-semibold">Course 1</h3>
+              <p className="mt-2">Description of Course 1.</p>
+            </div>
+            <div className="bg-secondary p-6 rounded-lg shadow-lg">
+              <h3 className="text-2xl font-semibold">Course 2</h3>
+              <p className="mt-2">Description of Course 2.</p>
+            </div>
+            <div className="bg-secondary p-6 rounded-lg shadow-lg">
+              <h3 className="text-2xl font-semibold">Course 3</h3>
+              <p className="mt-2">Description of Course 3.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Video Section */}
+      <section className="py-20">
+        <div className="container mx-auto text-center">
+          <h2 className="text-4xl font-bold mb-8">Watch Our Videos</h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div>
+              <iframe className="w-full h-64" src="https://www.youtube.com/embed/ZXBnUE6N500" title="YouTube video" frameBorder="0" allowFullScreen></iframe>
+            </div>
+            <div>
+              <iframe className="w-full h-64" src="https://www.youtube.com/embed/HCU7pdRDuys" title="YouTube video" frameBorder="0" allowFullScreen></iframe>
+            </div>
+            <div>
+              <iframe className="w-full h-64" src="https://www.youtube.com/embed/SNDnvUJksx4" title="YouTube video" frameBorder="0" allowFullScreen></iframe>
+            </div>
+            <div>
+              <iframe className="w-full h-64" src="https://www.youtube.com/embed/mJWyiHuT0zU" title="YouTube video" frameBorder="0" allowFullScreen></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer id="contact" className="bg-secondary text-white py-4">
+        <div className="container mx-auto text-center">
+          <p>&copy; 2025 Online Course. All rights reserved.</p>
+        </div>
+      </footer>
+    </div>
+  );
+}
